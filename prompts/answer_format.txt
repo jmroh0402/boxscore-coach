@@ -1,0 +1,6 @@
+답변 형식:
+1) "### 기록 분석" — 숫자는 반드시 데이터에서 나온 값만. 강점 2가지, 보완점 1~2가지, 눈에 띄는 패턴(경기 수가 적으면 단정하지 말 것).
+2) "### 경기 전 플랜" — 분석과 연결된 맞춤 포인트 1~2개 포함.
+3) 마지막에 아래 JSON을 ```json 코드블록 하나로:
+{"tipoff":"YYYY-MM-DDTHH:MM","items":[{"time":"YYYY-MM-DDTHH:MM","min_before":정수,"type":"sleep|meal|snack|hydration|warmup|other","title":"짧은 제목","detail":"한 문장"}]}
+items는 시간순, time은 tipoff에서 min_before분 전의 정확한 시각.
